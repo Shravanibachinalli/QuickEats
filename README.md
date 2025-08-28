@@ -32,4 +32,4 @@ We performed:
 - 🍔 Vendor dashboard for managing menus
 
 Contact
-- Email- 2207pratiksha@gmail.com
+- Email- shravanibachinalli21@gmail.com
